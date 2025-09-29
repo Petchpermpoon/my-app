@@ -1,4 +1,6 @@
 import Image from "next/image";
+import Link from "next/link";
+import ProductCard from "./components/ProductCard";
 
 export default function Home() {
   return (
@@ -50,6 +52,9 @@ export default function Home() {
             Read our docs
           </a>
         </div>
+        <div className="w-full flex items-center justify-center">
+          <ProductCard />
+        </div>
       </main>
       <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
         <a
@@ -97,6 +102,7 @@ export default function Home() {
           />
           Go to nextjs.org →
         </a>
+        <Link href="/users" className="hover:underline hover:underline-offset-4">Users Page</Link>
       </footer>
     </div>
   );

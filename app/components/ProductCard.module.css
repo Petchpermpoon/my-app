@@ -1,0 +1,15 @@
+.card {
+    background-color: #f97316; /* bg-orange-500 */
+    color: white;              /* text-white */
+    font-weight: bold;         /* font-bold */
+    padding-top: 0.5rem;       /* py-2 */
+    padding-bottom: 0.5rem;
+    padding-left: 1rem;        /* px-4 */
+    padding-right: 1rem;
+    border-radius: 0.5rem;    /* rounded */
+    transition: background-color 0.2s;
+}
+
+.card:hover {
+    background-color: #c2410c; /* hover:bg-orange-700 */
+}
